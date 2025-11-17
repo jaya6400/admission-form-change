@@ -390,7 +390,7 @@
     "jest-worker": "^27.5.1",
     "js-sdsl": "^4.2.0",
     "js-tokens": "^4.0.0",
-    "js-yaml": "^3.14.1",
+    "js-yaml": "^4.1.1",
     "jsdom": "^16.7.0",
     "jsesc": "^2.5.2",
     "json-parse-even-better-errors": "^2.3.1",
