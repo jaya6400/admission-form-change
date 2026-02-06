@@ -747,7 +747,7 @@
     "wbuf": "^1.7.3",
     "web-vitals": "^2.1.4",
     "webidl-conversions": "^6.1.0",
-    "webpack": "^5.75.0",
+    "webpack": "^5.105.0",
     "webpack-dev-middleware": "^5.3.3",
     "webpack-dev-server": "^4.11.1",
     "webpack-manifest-plugin": "^4.1.1",
